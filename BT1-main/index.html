@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio's Vu Hoang Son</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
+      integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+  </head>
+
+  <body class="theme--dark">
+    <header class="header" id="top">
+      <div class="container">
+        <a href="#home" class="header__brand">
+          <span class="header__logo">🅨</span>
+        </a>
+
+        <button class="header__toggle" id="hamburgerBtn">
+          <i class="bi bi-list"></i>
+        </button>
+
+        <nav class="nav" id="primaryNav">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a class="nav__link" href="#home">Home</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="#about">About</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="#projects">Projects</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <button class="btn btn--ghost" id="themeToggle" type="button">
+            <i class="bi bi-moon-stars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container">
+          <div class="hero__content reveal">
+            <div class="hero__kicker">Hello 👋 I am</div>
+            <h1 class="hero__title">Vu Hoang Son</h1>
+            <h5 class="hero__subtitle">Software Engineer</h5>
+            <p class="hero__desc">
+              Tôi xây dựng những trải nghiệm web nhanh, hiện đại và dễ dùng.
+            </p>
+            <div class="hero__actions">
+              <a href="#projects" class="btn btn--primary" id="viewWorkBtn">
+                <i class="bi bi-rocket-takeoff"></i> View My Work
+              </a>
+              <a href="#contact" class="btn btn--ghost">
+                <i class="bi bi-envelope"></i> Contact
+              </a>
+            </div>
+          </div>
+          <div class="hero__avatar-wrap reveal">
+            <img class="hero__avatar" src="./assets/A.jpg" alt="Avatar" />
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="about" id="about">
+        <div class="container">
+          <h2 class="section__title reveal">About Me</h2>
+          <div class="section__content">
+            <div class="about__text reveal">
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Deserunt deleniti corrupti expedita exercitationem ipsam,
+                laborum odit explicabo neque fugiat dicta modi asperiores
+                dolorum blanditiis saepe eveniet nesciunt rem ipsum sit adipisci
+                inventore doloribus! Voluptatum adipisci blanditiis velit
+                debitis odit corrupti aperiam! Maxime perspiciatis vitae,
+                incidunt eaque fugit dicta sunt quo.
+              </p>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam
+                natus nulla dicta praesentium unde asperiores cupiditate fugit
+                harum. Repellat ad perferendis alias, asperiores consequuntur ab
+                fuga minima ipsam rem officiis.
+              </p>
+              <a class="btn btn--primary" href="./assets/hq720.jpg" download>
+                <i class="bi bi-file-earmark-arrow-down"></i> Download CV
+              </a>
+            </div>
+            <aside class="about__list reveal">
+              <h5 class="about__list-title">
+                <i class="bi bi-stars"></i> Kỹ năng nổi bật
+              </h5>
+              <ul class="about__ul">
+                <li>HTML, CSS, JavaScript</li>
+                <li>ReactJS, VueJS, NextJS</li>
+                <li>Spring Boot, NestJS, Django</li>
+                <li>Java, Python, JavaScript, C++, Rust</li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="projects" id="projects">
+        <div class="container">
+          <h2 class="section__title reveal">Projects</h2>
+          <div class="section__content">
+            <article class="project-card reveal">
+              <a href="#">
+                <div class="project-card__media">
+                  <img
+                    class="project-card__img"
+                    src="./assets/TaskFlow.avif"
+                    alt="TaskFlow"
+                  />
+                </div>
+                <div class="project-card__body">
+                  <h5 class="project-card__title">TaskFlow</h5>
+                  <p class="project-card__desc">
+                    Web quản lý công việc gọn nhẹ, hỗ trợ kéo thả, lọc nhanh.
+                  </p>
+                  <ul class="project-card__tags">
+                    <li class="tag">JS</li>
+                    <li class="tag">HTML</li>
+                    <li class="tag">CSS</li>
+                  </ul>
+                </div>
+              </a>
+            </article>
+
+            <article class="project-card reveal">
+              <a href="#">
+                <div class="project-card__media">
+                  <img
+                    class="project-card__img"
+                    src="./assets/TaskFlow.avif"
+                    alt="TaskFlow"
+                  />
+                </div>
+                <div class="project-card__body">
+                  <h5 class="project-card__title">TaskFlow</h5>
+                  <p class="project-card__desc">
+                    Web quản lý công việc gọn nhẹ, hỗ trợ kéo thả, lọc nhanh.
+                  </p>
+                  <ul class="project-card__tags">
+                    <li class="tag">JS</li>
+                    <li class="tag">HTML</li>
+                    <li class="tag">CSS</li>
+                  </ul>
+                </div>
+              </a>
+            </article>
+
+            <article class="project-card reveal">
+              <a href="#">
+                <div class="project-card__media">
+                  <img
+                    class="project-card__img"
+                    src="./assets/TaskFlow.avif"
+                    alt="TaskFlow"
+                  />
+                </div>
+                <div class="project-card__body">
+                  <h5 class="project-card__title">TaskFlow</h5>
+                  <p class="project-card__desc">
+                    Web quản lý công việc gọn nhẹ, hỗ trợ kéo thả, lọc nhanh.
+                  </p>
+                  <ul class="project-card__tags">
+                    <li class="tag">JS</li>
+                    <li class="tag">HTML</li>
+                    <li class="tag">CSS</li>
+                  </ul>
+                </div>
+              </a>
+            </article>
+
+            <article class="project-card reveal">
+              <a href="#">
+                <div class="project-card__media">
+                  <img
+                    class="project-card__img"
+                    src="./assets/TaskFlow.avif"
+                    alt="TaskFlow"
+                  />
+                </div>
+                <div class="project-card__body">
+                  <h5 class="project-card__title">TaskFlow</h5>
+                  <p class="project-card__desc">
+                    Web quản lý công việc gọn nhẹ, hỗ trợ kéo thả, lọc nhanh.
+                  </p>
+                  <ul class="project-card__tags">
+                    <li class="tag">JS</li>
+                    <li class="tag">HTML</li>
+                    <li class="tag">CSS</li>
+                  </ul>
+                </div>
+              </a>
+            </article>
+
+            <article class="project-card reveal">
+              <a href="#">
+                <div class="project-card__media">
+                  <img
+                    class="project-card__img"
+                    src="./assets/TaskFlow.avif"
+                    alt="TaskFlow"
+                  />
+                </div>
+                <div class="project-card__body">
+                  <h5 class="project-card__title">TaskFlow</h5>
+                  <p class="project-card__desc">
+                    Web quản lý công việc gọn nhẹ, hỗ trợ kéo thả, lọc nhanh.
+                  </p>
+                  <ul class="project-card__tags">
+                    <li class="tag">JS</li>
+                    <li class="tag">HTML</li>
+                    <li class="tag">CSS</li>
+                  </ul>
+                </div>
+              </a>
+            </article>
+
+            <article class="project-card reveal">
+              <a href="#">
+                <div class="project-card__media">
+                  <img
+                    class="project-card__img"
+                    src="./assets/TaskFlow.avif"
+                    alt="TaskFlow"
+                  />
+                </div>
+                <div class="project-card__body">
+                  <h5 class="project-card__title">TaskFlow</h5>
+                  <p class="project-card__desc">
+                    Web quản lý công việc gọn nhẹ, hỗ trợ kéo thả, lọc nhanh.
+                  </p>
+                  <ul class="project-card__tags">
+                    <li class="tag">JS</li>
+                    <li class="tag">HTML</li>
+                    <li class="tag">CSS</li>
+                  </ul>
+                </div>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="contact" id="contact">
+        <div class="container">
+          <h2 class="section__title reveal">Contact</h2>
+          <form id="contactForm" class="form reveal" novalidate>
+            <div class="form__row">
+              <div class="form__group">
+                <label for="name" class="form__label">Name</label>
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  class="form__input"
+                  placeholder="Nguyễn Văn A"
+                />
+                <small class="form__error" id="nameError"></small>
+              </div>
+              <div class="form__group">
+                <label for="email" class="form__label">Email</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  class="form__input"
+                  placeholder="email@domain.com"
+                />
+                <small class="form__error" id="emailError"></small>
+              </div>
+            </div>
+            <div class="form__group">
+              <label for="message" class="form__label">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                class="form__input"
+                rows="5"
+                placeholder="Lời nhắn của bạn..."
+              ></textarea>
+              <small class="form__error" id="messageError"></small>
+            </div>
+            <button type="submit" class="btn btn--primary">
+              <i class="bi bi-send-fill"></i>
+              Submit
+            </button>
+            <div class="form__success hide" id="formSuccess">
+              ✅ Cảm ơn bạn đã gửi liên hệ!
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div>© 2025 Vu Hoang Son. All rights reserved.</div>
+        <div class="footer__social">
+          <a class="footer__icon" href="#"><i class="bi bi-github"></i></a>
+          <a class="footer__icon" href="#"><i class="bi bi-linkedin"></i></a>
+          <a class="footer__icon" href="#"><i class="bi bi-twitter-x"></i></a>
+          <a class="footer__icon" href="#"><i class="bi bi-facebook"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/app.js"></script>
+  </body>
+</html>
